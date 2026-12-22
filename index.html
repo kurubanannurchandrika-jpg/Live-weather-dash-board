@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🌤 Weather Dashboard</h1>
+        <p>Check live weather and 5-day forecasts</p>
+    </header>
+
+    <main class="container">
+
+        <section class="search-section">
+            <form id="search-form">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter city name..."
+                    aria-label="City name"
+                    maxlength="80"
+                >
+                <button type="submit" id="search-btn">
+                    Search
+                </button>
+            </form>
+
+            <p id="message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section id="weather-result" hidden>
+
+            <div class="current-weather">
+                <div class="location">
+                    <h2 id="city-name"></h2>
+                    <p id="current-date"></p>
+                </div>
+
+                <div class="current-info">
+                    <div class="weather-icon" id="weather-icon"></div>
+                    <div>
+                        <h2 id="temperature"></h2>
+                        <p id="weather-description"></p>
+                    </div>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail-card">
+                        <span>Feels Like</span>
+                        <strong id="feels-like"></strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>Humidity</span>
+                        <strong id="humidity"></strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>Wind Speed</span>
+                        <strong id="wind-speed"></strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>Precipitation</span>
+                        <strong id="precipitation"></strong>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="forecast-heading">5-Day Forecast</h2>
+
+            <div id="forecast-list" class="forecast-grid">
+                <!-- Forecast cards inserted by JavaScript -->
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Weather data provided by Open-Meteo</p>
+        </footer>
+
+    </main>
+
+    <script src="sc.js"></script>
+</body>
+</html>
